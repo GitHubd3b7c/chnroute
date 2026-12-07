@@ -1555,6 +1555,7 @@ add list=CN address=113.24.0.0/14 comment=AS4809
 add list=CN address=113.31.96.0/19 comment=AS4809
 add list=CN address=113.31.144.0/20 comment=AS4809
 add list=CN address=113.31.160.0/19 comment=AS4809
+add list=CN address=113.31.192.0/20 comment=AS4809
 add list=CN address=113.44.0.0/16 comment=AS4809
 add list=CN address=113.45.0.0/18 comment=AS4809
 add list=CN address=113.45.64.0/19 comment=AS4809
@@ -3270,10 +3271,6 @@ add list=CN address=203.223.19.0/24 comment=AS4809
 add list=CN address=203.223.20.0/24 comment=AS4809
 add list=CN address=204.77.130.0/24 comment=AS4809
 add list=CN address=205.198.19.0/24 comment=AS4809
-add list=CN address=207.57.167.0/24 comment=AS4809
-add list=CN address=207.57.168.0/24 comment=AS4809
-add list=CN address=207.57.174.0/24 comment=AS4809
-add list=CN address=207.57.182.0/24 comment=AS4809
 add list=CN address=210.2.0.0/23 comment=AS4809
 add list=CN address=210.5.128.0/19 comment=AS4809
 add list=CN address=210.12.0.0/16 comment=AS4809
