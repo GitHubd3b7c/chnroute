@@ -247,7 +247,8 @@ add list=CN address=43.230.221.0/24 comment=AS4809
 add list=CN address=43.230.222.0/23 comment=AS4809
 add list=CN address=43.231.41.0/24 comment=AS4809
 add list=CN address=43.231.46.0/23 comment=AS4809
-add list=CN address=43.231.96.0/22 comment=AS4809
+add list=CN address=43.231.96.0/24 comment=AS4809
+add list=CN address=43.231.99.0/24 comment=AS4809
 add list=CN address=43.231.103.0/24 comment=AS4809
 add list=CN address=43.231.144.0/20 comment=AS4809
 add list=CN address=43.231.160.0/21 comment=AS4809
