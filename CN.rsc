@@ -913,7 +913,6 @@ add list=CN address=103.52.172.0/22 comment=AS4809
 add list=CN address=103.52.176.0/22 comment=AS4809
 add list=CN address=103.52.196.0/22 comment=AS4809
 add list=CN address=103.53.124.0/22 comment=AS4809
-add list=CN address=103.53.208.0/24 comment=AS4809
 add list=CN address=103.53.211.0/24 comment=AS4809
 add list=CN address=103.55.172.0/22 comment=AS4809
 add list=CN address=103.55.228.0/22 comment=AS4809
