@@ -70,6 +70,7 @@ add list=CN address=14.255.254.0/24 comment=AS4809
 add list=CN address=16.2.142.0/23 comment=AS4809
 add list=CN address=23.247.128.0/24 comment=AS4809
 add list=CN address=23.247.130.0/24 comment=AS4809
+add list=CN address=27.0.80.0/21 comment=AS4809
 add list=CN address=27.0.128.0/24 comment=AS4809
 add list=CN address=27.0.130.0/23 comment=AS4809
 add list=CN address=27.0.164.0/22 comment=AS4809
@@ -2534,7 +2535,6 @@ add list=CN address=139.170.0.0/16 comment=AS4809
 add list=CN address=139.186.0.0/16 comment=AS4809
 add list=CN address=139.189.0.0/16 comment=AS4809
 add list=CN address=139.196.0.0/16 comment=AS4809
-add list=CN address=139.198.255.0/24 comment=AS4809
 add list=CN address=139.199.0.0/16 comment=AS4809
 add list=CN address=139.200.0.0/13 comment=AS4809
 add list=CN address=139.208.0.0/13 comment=AS4809
@@ -2672,6 +2672,7 @@ add list=CN address=160.191.195.0/24 comment=AS4809
 add list=CN address=160.202.152.0/22 comment=AS4809
 add list=CN address=160.202.212.0/22 comment=AS4809
 add list=CN address=160.202.224.0/19 comment=AS4809
+add list=CN address=160.222.168.0/21 comment=AS4809
 add list=CN address=160.250.14.0/23 comment=AS4809
 add list=CN address=160.250.84.0/23 comment=AS4809
 add list=CN address=160.250.102.0/23 comment=AS4809
@@ -2908,6 +2909,7 @@ add list=CN address=202.61.88.0/22 comment=AS4809
 add list=CN address=202.62.112.0/22 comment=AS4809
 add list=CN address=202.63.160.0/20 comment=AS4809
 add list=CN address=202.65.96.0/24 comment=AS4809
+add list=CN address=202.68.96.0/21 comment=AS4809
 add list=CN address=202.69.4.0/23 comment=AS4809
 add list=CN address=202.69.16.0/20 comment=AS4809
 add list=CN address=202.72.112.0/20 comment=AS4809
@@ -3263,6 +3265,7 @@ add list=CN address=203.215.236.0/24 comment=AS4809
 add list=CN address=203.223.17.0/24 comment=AS4809
 add list=CN address=203.223.19.0/24 comment=AS4809
 add list=CN address=203.223.20.0/24 comment=AS4809
+add list=CN address=204.10.96.0/21 comment=AS4809
 add list=CN address=204.77.130.0/24 comment=AS4809
 add list=CN address=205.198.19.0/24 comment=AS4809
 add list=CN address=210.2.0.0/23 comment=AS4809
