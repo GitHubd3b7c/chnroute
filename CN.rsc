@@ -2499,7 +2499,6 @@ add list=CN address=132.237.134.0/24 comment=AS4809
 add list=CN address=133.226.32.0/20 comment=AS4809
 add list=CN address=134.175.0.0/16 comment=AS4809
 add list=CN address=138.113.30.0/24 comment=AS4809
-add list=CN address=138.113.40.0/24 comment=AS4809
 add list=CN address=138.113.59.0/24 comment=AS4809
 add list=CN address=138.113.94.0/24 comment=AS4809
 add list=CN address=138.113.96.0/22 comment=AS4809
